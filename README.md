@@ -1,3 +1,5 @@
+![Team working around the reBot cell](docs/hero.jpg)
+
 # steel_team: reBot B601 pick-and-place
 
 Leukerbad hackathon project. A Seeed Studio **reBot Arm B601-DM** sorts objects (cans, paper
